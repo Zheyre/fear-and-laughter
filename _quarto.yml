@@ -3,8 +3,14 @@ project:
 
 website:
   title: "Fear & Laughter"
+  description: "A data story about why people pay to be scared and why they pay to laugh, built from 3,364 Hollywood movies and 32,000 horror films."
+  site-url: "https://zheyre.github.io/fear-and-laughter/"
+  favicon: favicon.svg
+  open-graph: true
+  page-navigation: true
+  back-to-top-navigation: true
   page-footer:
-    center: "Data: The Numbers and TMDB via TidyTuesday  ✦  A data story by Zheyre Tolliver"
+    center: "Data: The Numbers and TMDB via TidyTuesday  ✦  A data story by Zheyre Tolliver  ✦  New College of Florida, 2026"
   navbar:
     left:
       - href: index.qmd
@@ -19,6 +25,10 @@ website:
         text: The Psychology of Fear
       - href: about.qmd
         text: About
+    right:
+      - icon: github
+        href: https://github.com/Zheyre/fear-and-laughter
+        aria-label: GitHub repository
 
 format:
   html:
